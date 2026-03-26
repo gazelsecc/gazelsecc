@@ -1,0 +1,30 @@
+{
+  "api_keys": {
+    "shodan": "YOUR_SHODAN_API_KEY_HERE",
+    "hunterio": "YOUR_HUNTERIO_API_KEY_HERE",
+    "virustotal": "YOUR_VIRUSTOTAL_API_KEY_HERE",
+    "ipinfo": "YOUR_IPINFO_API_KEY_HERE",
+    "twocaptcha": "YOUR_2CAPTCHA_API_KEY_HERE"
+  },
+  "settings": {
+    "default_timeout": 30,
+    "max_retries": 3,
+    "user_agent_rotation": true,
+    "use_proxy": false,
+    "save_results": true,
+    "output_format": "text",
+    "language": "tr"
+  },
+  "proxy_settings": {
+    "http_proxy": "",
+    "https_proxy": "",
+    "proxy_list": "proxies.txt",
+    "proxy_test_url": "http://httpbin.org/ip"
+  },
+  "paths": {
+    "output_dir": "results",
+    "logs_dir": "logs",
+    "temp_dir": "temp",
+    "tools_dir": "tools"
+  }
+}
